@@ -2,7 +2,7 @@
 
 С прибытием в Рим — вечный город и столицу Легиона!
 
-![Панорама вечного Рима](https://artempriemnii1624-max.github.io/spqr-motd/spqr_roma.webp)
+![SPQR — ROMA AETERNA](https://raw.githubusercontent.com/artempriemnii1624-max/spqr-motd/refs/heads/main/spqr_roma.webp)
 
 ## Правила сервера
 
